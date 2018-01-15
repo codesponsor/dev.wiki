@@ -1,23 +1,23 @@
 [![Slack](https://img.shields.io/badge/slack-online-green.svg)](https://slack.codesponsor.io)
 
-# Code Sponsor Open Source Development Funding Program
+## Code Sponsor Open Source Development Funding Program
 
-Our mission is to help sustain open source code by providing funding through ethical advertising and sponsorships.
+Our mission is to help sustain open source code by providing funding through [ethical advertising](https://github.com/codesponsor/dev/wiki/What-is-Ethical-Advertising%3F) and sponsorships.
 
-## Target Channels
+### Target Channels
 
 * Application websites (e.g. jsbin.com)
 * Documentation websites (e.g. devhints.io)
 * Code repositority platforms (e.g. gitlab.com)
 * Newsletters
 
-## Q1 2018 Goals
+### Q1 2018 Goals
 
-1. Funding Distribution Technology
+##### Funding Distribution Technology
 
-The core technology behind Code Sponsor will be the method of distributing funds. Up until now, funds have always been manually distributed via USD through multiple online payment platforms. With scalability being the biggest challenge, distributions will shift to using crypto currency (TBD). The distributions will be performed via smart contracts.
+The core technology behind Code Sponsor will be the method of distributing funds. Up until now, funds have always been manually distributed via USD through multiple online payment platforms. With scalability being the biggest challenge, distributions will shift to using crypto-currency (TBD). The distributions will be performed via smart contracts.
 
-1. Sponsor (Advertiser) Portal
+##### Sponsor (Advertiser) Portal
 
 The sponsor will be able to create an account through the sponsor portal. In there, the sponsor will be able to:
 
@@ -26,7 +26,7 @@ The sponsor will be able to create an account through the sponsor portal. In the
 * View statistics and analytics
 * Establish filters for desired projects to sponsor
 
-1. Developer (Publisher) Portal
+##### Developer (Publisher) Portal
 
 Any developer will be able to join Code Sponsor and submit their properties for approval. Each property that is accepted to be sponsored will receive code that they can add to all of the target channels they choose.
 
@@ -36,7 +36,7 @@ They will also be able to:
 * Reject specific sponsors
 * View statistics and analytics
 
-1. Administrative
+##### Administrative
 
 The platform will need to have a way for administrators to manage the different aspects of the project.
 
@@ -45,7 +45,7 @@ The platform will need to have a way for administrators to manage the different 
 * Manage developer accountsj
 * Manage distributions
 
-## More information
+### More information
 
 If you have more thoughts on sustaining open source, we'd love to talk!
 
