@@ -16,7 +16,7 @@ Our mission is to help sustain open source code by providing funding through [et
 
 #### Funding Distribution
 
-The core technology behind Code Sponsor will be the method of distributing funds. Up until now, funds have always been manually distributed via USD through multiple online payment platforms. With scalability being the biggest challenge, distributions will shift to using crypto-currency (TBD). The distributions will be performed via smart contracts.
+The core technology behind Code Sponsor will be the method of distributing funds. Up until now, funds have always been manually distributed via USD through multiple online payment platforms. As this platform grows, it needs to be built with an eye towards a simpler funding distribution mechanism.
 
 #### Sponsor (Advertiser) Portal
 
