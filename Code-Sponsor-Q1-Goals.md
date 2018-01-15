@@ -9,6 +9,7 @@ Our mission is to help sustain open source code by providing funding through [et
 * Application websites (e.g. jsbin.com)
 * Documentation websites (e.g. devhints.io)
 * Code repositority platforms (e.g. gitlab.com)
+* Forums (e.g. discourse.org)
 * Newsletters
 
 ### Q1 2018 Goals
